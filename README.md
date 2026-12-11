@@ -1,34 +1,14 @@
-# House Price Predictor 🏠
+# House Price Predictor
 
-A simple regression project: give it the size, number of bedrooms and age of a house,
-and it guesses the price.
+A small project where I predict the price of a house from its size, number of bedrooms and age using linear regression.
 
-I used a small practice dataset (30 houses, prices made up) so the whole thing
-is easy to follow from start to finish.
+The data in houses.csv is a practice set of 30 houses I made up myself, so the prices aren't real. It was just enough to understand how the model works: bigger houses go up in price and older ones go down.
 
-## What it does
+To run it:
 
-- Reads `houses.csv` with pandas
-- Trains a Linear Regression model with scikit-learn
-- Shows how far off the predictions are on average (mean absolute error)
-- Prints what the model learned about each feature
-- Predicts the price of a new example house
-
-## How to run it
-
-```bash
+```
 pip install -r requirements.txt
 python predict.py
 ```
 
-## What I learned
-
-- Linear regression is basically fitting the best straight line through the data
-- The coefficients tell you a story: bigger houses cost more, older houses cost less
-- Mean absolute error is an easy way to explain model accuracy to anyone
-
-## Ideas for later
-
-- Swap in a real dataset (like the Kaggle house prices one)
-- Try a Random Forest and see if it beats linear regression
-- Add a plot of predicted vs actual prices
+Later I want to try it on a real dataset, like the house prices one on Kaggle.
